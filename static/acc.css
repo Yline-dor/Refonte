@@ -1,0 +1,749 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+/* Header */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 50px;
+  background-color: #004080;
+  color: white;
+}
+
+header .logo img {
+  max-height: 50px;
+}
+
+header nav {
+  flex-grow: 1;
+  text-align: center;
+}
+
+header nav ul {
+  list-style: none;
+  display: inline-flex; /* S'assure que les éléments restent en ligne */
+  gap: 20px; /* Espacement uniforme */
+}
+
+header nav ul li {
+  display: inline-block;
+}
+
+header nav ul li a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+header nav ul li a:hover {
+  text-decoration: underline;
+}
+/* Style général pour le menu */
+nav ul {
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  justify-content: space-around;
+}
+
+/* Style pour chaque élément de liste */
+nav ul li {
+  position: relative;
+}
+
+/* Style du lien */
+nav ul li a {
+  text-decoration: none;
+  color: #0078d4; /* Couleur du texte */
+  padding: 10px 20px;
+  display: block;
+}
+
+/* Style du bouton */
+nav ul li button {
+  background-color: #007bff; /* Couleur de fond du bouton */
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px; /* Coins arrondis */
+  cursor: pointer;
+  display: inline-block;
+}
+
+nav ul li button a {
+  color: white; /* Couleur du texte à l'intérieur du bouton */
+  text-decoration: none;
+  display: block;
+}
+
+/* Effet au survol du bouton */
+nav ul li button:hover {
+  background-color: #0056b3; /* Couleur de fond lorsque l'on survole */
+}
+
+/* Style au survol du lien */
+nav ul li a:hover {
+  color: #007bff;
+}
+
+/* Section Hero */
+.hero {
+  background-image: url("../static/acc/héro.png");
+  background-size: cover;
+  background-position: center;
+  height: 70vh; /* Pleine hauteur de l'écran */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: #fff;
+  min-height: 50vh;
+}
+
+.hero-content {
+  max-width: 80%;
+  margin: 0 auto;
+}
+
+.hero h1 {
+  font-size: 3rem;
+  font-weight: bold;
+  margin-bottom: 1rem;
+}
+
+.hero p {
+  font-size: 1.2rem;
+  margin-bottom: 2rem;
+}
+
+.cta-button {
+  padding: 10px 20px;
+  background-color: #FFDC2E; /* Couleur vive */
+  color: #fff;
+  text-decoration: none;
+  border-radius: 5px;
+  font-size: 1.1rem;
+}
+
+.cta-button:hover {
+  background-color: #FFDC2E;
+}
+
+/* Section "Qui sommes-nous ?" */
+.who-we-are {
+  padding: 50px 20px;
+  background-color: #f8f8f8; /* Fond clair */
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex; /* Organisation en deux colonnes */
+  gap: 80px; /* Espacement entre le texte et l'image */
+  align-items: flex-start; /* Aligne les éléments en haut */
+}
+
+.text-and-stats {
+  flex: 2; /* Texte et statistiques prennent plus de place */
+  display: flex;
+  flex-direction: column; /* Empile texte et stats verticalement */
+  gap: 30px; /* Espace entre le texte et les stats */
+}
+
+.text h2 {
+  font-size: 2.5rem;
+  font-weight: bold;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.text p {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  color: #555;
+}
+
+.cta-button {
+  display: inline-block;
+  padding: 10px 20px;
+  background-color: #f8ff33; /* Couleur vive */
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+  font-size: 1rem;
+}
+
+.cta-button:hover {
+  background-color: #021874;
+}
+
+.stats {
+  display: flex; /* Les stats sont alignées horizontalement */
+  flex-wrap: wrap; /* Permet de passer sur plusieurs lignes si nécessaire */
+  gap: 20px; /* Espacement entre les statistiques */
+}
+
+.stat {
+  flex: 1 1 45%; /* Chaque statistique prend 45% de la largeur disponible */
+  text-align: center;
+}
+
+.stat h3 {
+  font-size: 2.5rem;
+  font-weight: bold;
+  color: #021874;
+  margin-bottom: 10px;
+}
+
+.stat p {
+  font-size: 1rem;
+  color: #555;
+}
+
+/* Image à droite */
+.image {
+  flex: 2; /* L'image prend moins de place que le texte */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.image img {
+  max-width: 100%; /* L'image occupe toute la largeur disponible */
+  height: auto;
+  border-radius: 12px;
+}
+
+/* Responsivité : sur mobile, tout s'empile verticalement */
+@media (max-width: 768px) {
+  .container {
+    flex-direction: column; /* Passe en colonne sur mobile */
+    align-items: center;
+  }
+
+  .text-and-stats {
+    width: 100%; /* Prend toute la largeur sur mobile */
+  }
+
+  .stats {
+    justify-content: center; /* Centre les stats */
+  }
+
+  .image {
+    margin-top: 20px;
+    width: 100%; /* L'image prend toute la largeur */
+  }
+}/* Section Services */
+.services {
+  padding: 50px 20px;
+  background-color: #f9f9f9;
+  text-align: center;
+}
+
+/* Titre "NOS SERVICES" */
+.services .title {
+  font-size: 2.5rem;
+  font-weight: bold;
+  color: #333;
+  margin-bottom: 30px;
+}
+
+/* Grille des services */
+.service-list {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); /* 3 colonnes pour gérer 6 grilles */
+  gap: 20px; /* Espacement entre les grilles */
+  max-width: 1200px; /* Limite la largeur totale */
+  margin: 0 auto; /* Centre la grille horizontalement */
+}
+
+/* Carte de chaque service */
+.service {
+  background-color: #fff;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  padding: 15px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  height: 280px; /* Taille uniforme pour chaque grille */
+}
+
+.service:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 12px rgba(0, 0, 0, 0.2);
+}
+
+/* Image dans chaque service */
+.service img {
+  width: 100%;
+  height: 150px; /* Taille fixe de l'image */
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 10px;
+}
+
+/* Titre sous chaque image */
+.service h3 {
+  font-size: 1rem;
+  color: #333;
+  margin: 0;
+  font-weight: 600;
+}
+
+/* Responsive - Disposition adaptée pour tablettes et mobiles */
+@media (max-width: 1024px) {
+  .service-list {
+    grid-template-columns: repeat(2, 1fr); /* 2 colonnes pour écrans moyens */
+    gap: 30px;
+  }
+}
+
+@media (max-width: 600px) {
+  .service-list {
+    grid-template-columns: 1fr; /* 1 colonne pour écrans petits */
+  }
+}
+
+/* Section Nos Réalisations */
+.realisations {
+  position: relative;
+  height: 400px; /* Ajustez la hauteur selon vos besoins */
+  display: flex;
+  align-items: center; /* Centre verticalement le contenu */
+  justify-content: center; /* Centre horizontalement le contenu */
+  text-align: center;
+  color: #fff;
+  padding: 0; /* Supprime les marges ou paddings potentiels */
+  margin: 0;
+  overflow: hidden; /* Évite les débordements */
+}
+
+
+/* Section Nos Réalisations */
+.realisations {
+  position: relative;
+  height: 400px; /* Hauteur adaptée à la section */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: #fff;
+  padding: 20px;
+  overflow: hidden; /* Empêche l'image de dépasser */
+  background: linear-gradient(
+      rgba(0, 0, 0, 0.4),
+      rgba(0, 0, 0, 0.4)
+    ), /* Superposition sombre */
+    url("../static/acc/v2050_1376.png") no-repeat center center; /* Image centrée */
+  background-size: cover; /* L'image occupe tout le cadre */ 
+  }
+/* Contenu centré */
+.realisations-content {
+  max-width: 800px;
+  z-index: 1; /* Assure que le contenu reste au-dessus de l'image */
+}
+
+/* Titre principal */
+.realisations .title {
+  font-size: 3rem;
+  font-weight: bold;
+  margin-bottom: 15px;
+  color: #fff;
+}
+
+/* Bouton */
+.realisations .button {
+  display: inline-block;
+  padding: 12px 30px;
+  font-size: 1rem;
+  color: #fff;
+  background-color: #FF5733; /* Couleur accentuée */
+  text-decoration: none;
+  border-radius: 5px;
+  transition: background-color 0.3s ease;
+}
+
+.realisations .button:hover {
+  background-color: #C4411D; /* Couleur légèrement plus foncée au survol */
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .realisations {
+    height: 300px; /* Hauteur ajustée pour mobile */
+  }
+
+  .realisations .title {
+    font-size: 2rem;
+  }
+
+  .realisations .button {
+    padding: 10px 25px;
+    font-size: 0.9rem;
+  }
+}
+
+/* Section Pourquoi Travailler Avec Nous */
+.why-us {
+  padding: 40px 20px; /* Ajoute un peu de padding autour de la section */
+  background-color: #f9f9f9; /* Fond clair */
+  text-align: center; /* Centre tout le contenu dans cette section */
+}
+
+.why-us .title {
+  font-size: 2.5rem;
+  font-weight: bold;
+  color: #333;/* Couleur du texte */
+  margin-bottom: 40px; /* Espacement sous le titre */
+}
+
+/* Conteneur des colonnes */
+.features {
+  display: flex; /* Flexbox pour les afficher horizontalement */
+  grid-template-columns: repeat(3, 1fr); /* 3 colonnes égales */
+  justify-content: center; /* Centrer les features */
+  gap: 30px; /* Espacement entre chaque feature */
+  max-width: 1200px;
+  margin: 0 auto; /* Centre la grille */
+  margin-top: 20px; /* Espacement entre le titre et les features */
+}
+
+/* Chaque colonne */
+.feature {
+  background-color: transparent; /* Supprime le fond */;
+  border: none; /* Supprime la bordure */
+  border-radius: 8px;
+  padding: 20px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* Ombre discrète */
+  text-align: center;
+  transition: transform 0.3s, box-shadow 0.3s;
+  max-width: none; /* Supprimer l'ombre */
+}
+
+
+/* Ajustement des titres et descriptions */
+.pourquoi-travailler .feature h3 {
+  font-size: 1.5rem; /* Taille du titre de la feature */
+  margin-bottom: 15px; /* Espacement entre le titre et la description */
+  color: #333; /* Couleur du texte */
+}
+
+.pourquoi-travailler .feature p {
+  font-size: 1rem; /* Taille du texte de la description */
+  color: #555; /* Couleur de la description */
+}
+
+/* Effet au survol */
+.feature:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 15px rgba(0, 0, 0, 0.2);
+}
+
+/* Icône */
+.feature .icon img {
+  width: 50px; /* Taille de l'icône */
+  height: 50px;
+  margin-bottom: 15px; /* Espace entre l'icône et le titre */
+}
+
+/* Titre de la colonne */
+.feature h3 {
+  font-size: 1.3rem;
+  color: #333;
+  margin-bottom: 15px;
+}
+
+/* Description */
+.feature p {
+  font-size: 1rem;
+  color: #555;
+  line-height: 1.6;
+}
+
+/* Centrer le titre */
+.pourquoi-travailler .title {
+  text-align: center; /* Centre le texte horizontalement */
+  margin-bottom: 30px; /* Ajoute un espacement sous le titre */
+  font-size: 2.5rem; /* Taille du titre */
+  color: #333; /* Couleur du texte */
+}
+
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+  .features {
+    grid-template-columns: repeat(2, 1fr); /* 2 colonnes pour tablettes */
+  }
+}
+
+@media (max-width: 768px) {
+  .features {
+    grid-template-columns: 1fr; /* 1 colonne pour mobile */
+  }
+
+  .why-us .title {
+    font-size: 2rem;
+  }
+}
+
+/* Section client feedback */
+#client-feedback {
+  padding: 4rem 2rem;
+  background-color: #021874; /* Couleur de fond du conteneur */
+  color: #fff; /* Texte en blanc */
+}
+
+/* Conteneur principal */
+.feedback-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: stretch; /* Assure que les éléments à gauche et à droite soient de la même hauteur */
+  gap: 1rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Partie gauche : Titre et statistiques */
+.feedback-left {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center; /* Aligne verticalement les éléments à gauche */
+}
+
+.feedback-title {
+  font-size: 2rem;
+  font-weight: bold;
+  margin-bottom: 1rem;
+}
+
+.feedback-stats {
+  display: flex;
+  gap: 2rem; /* Espacement entre les éléments */
+  flex-direction: column; /* Aligner les stats les unes sous les autres */
+}
+
+.stat-item {
+  display: flex;
+  flex-direction: column;
+  justify-content: center; /* Centre les éléments */
+}
+
+.stat-item h3 {
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+.stat-item p {
+  font-size: 1rem;
+  color: #ddd; /* Couleur claire pour le texte secondaire */
+  margin-top: 0.5rem;
+}
+
+/* Partie droite : Profil et commentaire */
+.feedback-right {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center; /* Assure que la partie droite soit également centrée */
+  align-items: center;
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  padding: 2rem;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.profile-image {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  margin-bottom: 1rem;
+}
+
+.profile-name {
+  font-size: 1.2rem;
+  font-weight: bold;
+  margin-bottom: 0.5rem;
+  color: #060607;
+}
+
+.profile-comment {
+  font-size: 1rem;
+  color: #666;
+  text-align: center;
+  line-height: 1.5;
+}
+
+/* Responsivité : Les éléments se réarrangent sur petits écrans */
+@media (max-width: 768px) {
+  .feedback-container {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .feedback-left {
+    text-align: center;
+  }
+
+  .feedback-stats {
+    gap: 1rem;
+  }
+}
+
+/* Section "Ils nous ont fait confiance" */
+#trusted {
+  padding: 4rem 2rem; /* Espacement interne */
+  background-color: #f9f9f9; /* Fond de la section */
+  text-align: center; /* Centrer les éléments */
+}
+
+/* Titre de la section */
+.section-title {
+  font-size: 2rem; /* Taille du titre */
+  color: #060607; /* Couleur sombre */
+  margin-bottom: 2rem; /* Marge sous le titre */
+  font-weight: 600;
+  margin-top: -2rem; /* S'assurer que le titre est bien tout en haut */
+  text-align: center; /* Centrer tout le contenu dans la section */
+  margin-bottom: 2rem; /* Marge sous le titre */
+}
+
+
+/* Conteneur des logos */
+.logo-container {
+  display: flex; /* Utilisation de flexbox pour aligner les logos horizontalement */
+  justify-content: center; /* Centrer les logos horizontalement */
+  gap: 2rem; /* Espacement entre les logos */
+  align-items: center; /* Alignement des logos au centre verticalement */
+  flex-wrap: wrap; /* Permet aux logos de passer à la ligne sur petits écrans */
+  margin-top: 2rem; /* Marge au-dessus des logos */
+}
+
+/* Style des logos */
+.partner-logo {
+  max-width: 1500px; /* Limite la largeur des logos */
+  max-height: 50px; /* Limite la hauteur des logos */
+  object-fit: contain; /* Préserve le ratio d'aspect */
+  transition: transform 0.3s ease; /* Effet de transition au survol */
+}
+
+.partner-logo:hover {
+  transform: scale(1.05); /* Agrandissement des logos au survol */
+}
+
+/* Responsivité pour les écrans plus petits */
+@media (max-width: 768px) {
+  .logo-container {
+    gap: 1rem; /* Réduit l'espacement entre les logos */
+    flex-direction: column; /* Aligne les logos en colonne sur les petits écrans */
+    align-items: center; /* Centre les logos */
+  }
+
+  .partner-logo {
+    max-width: 100px; /* Réduit la taille des logos sur les petits écrans */
+    margin-bottom: 1rem; /* Espacement entre les logos quand ils sont en colonne */
+  }
+}
+
+/* Footer */
+/* Conteneur général du footer */
+.footer {
+  background-color: white;
+  color: #003366;
+  padding: 40px 20px;
+  font-size: 0.9em;
+}
+
+/* Conteneur pour les sections principales */
+.footer-container {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr); /* 6 colonnes de largeur égale */
+  gap: 60px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+.footer-logo img {
+  height: 50px; /* Ajustez la hauteur selon vos besoins */
+  width: auto; /* Garde les proportions correctes */
+  max-width: 100%; /* Assure que le logo ne dépasse pas son conteneur */
+  display: block; /* Évite les espaces indésirables sous l'image */
+  margin: 0 auto; /* Centre le logo dans son conteneur */
+}
+.footer-logo {
+  text-align: center; /* Centre le logo et le texte */
+  padding: 10px 0; /* Réduit les espaces autour du logo */
+}
+  
+/* Sections individuelles */
+.footer-section h4 {
+  font-size: 1em;
+  margin-bottom: 10px;
+}
+
+.footer-section p,
+.footer-section ul {
+  margin: 5px 0;
+  padding: 0;
+  list-style: none;
+}
+
+.footer-section ul li {
+  margin-bottom: 5px;
+}
+
+.footer-section ul li a {
+  color: #003366;
+  text-decoration: none;
+}
+
+.footer-section ul li a:hover {
+  text-decoration: underline;
+}
+
+/* Section "S'abonner" */
+.footer-subscribe form {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.subscribe-input {
+  flex: 1;
+  padding: 8px;
+  border: none;
+  border-radius: 3px;
+}
+
+.subscribe-btn {
+  background-color: #003366;
+  color: white;
+  border: none;
+  border-radius: 3px;
+  padding: 8px 12px;
+  cursor: pointer;
+}
+
+/* Bas de page */
+.footer-bottom {
+  text-align: center;
+  margin-top: 20px;
+  border-top: 1px solid #003366;
+  padding-top: 10px;
+}
+
+.social-icons a {
+  color: #003366;
+  text-decoration: none;
+  margin-left: 10px;
+}
+
+.social-icons a:hover {
+  color: #0078d4;
+}

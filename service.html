@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nos Services</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="font-sans text-gray-700">
+
+  <!-- Header -->
+  <header class="bg-blue-800 text-white">
+    <div class="container mx-auto flex items-center justify-between py-4 px-6">
+      <div class="logo">
+        <img src="./static/images/logo.png" alt="Logo" class="h-12">
+      </div>
+      <nav>
+        <ul class="flex gap-6">
+          <li><a href="/accueil" class="hover:underline">Accueil</a></li>
+          <li><a href="/àpropos" class="hover:underline">À propos</a></li>
+          <li><a href="/projet" class="hover:underline">Projets</a></li>
+          <li>
+            <button class="bg-yellow-400 hover:bg-yellow-500 text-blue-800 font-bold px-4 py-2 rounded">
+              <a href="/services">Services</a>
+            </button>
+          </li>
+          <li><a href="/partenaire" class="hover:underline">Partenaires</a></li>
+          <li><a href="/contact" class="hover:underline">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Intro Section -->
+  <main class="bg-gray-50">
+    <section class="text-center py-16">
+      <h1 class="text-4xl font-bold text-blue-800 mb-4">Nos Services</h1>
+      <p class="max-w-3xl mx-auto text-lg leading-relaxed">
+        Bienvenue chez SGCI, votre partenaire de choix pour des solutions complètes et performantes 
+        dans les domaines du BTP, du génie civil, de l'électricité, de la maintenance et de la climatisation. 
+        Nous mettons notre expertise et notre savoir-faire au service de vos projets pour garantir des résultats 
+        de qualité supérieure, conformes à vos attentes et aux normes en vigueur. Découvrez nos domaines d’intervention :
+      </p>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services py-16">
+      <div class="grid gap-8 md:grid-cols-2 lg:grid-cols-3 max-w-7xl mx-auto px-6">
+        <!-- Card 1 -->
+        <div class="card bg-white shadow-lg rounded-lg overflow-hidden transform hover:scale-105 transition-transform">
+          <img src="./static/ser/batiment.jpg" alt="Bâtiment" class="w-full h-40 object-cover">
+          <div class="p-4">
+            <h3 class="text-xl font-bold text-blue-800 mb-2">Bâtiment</h3>
+            <p class="text-gray-600">La construction, aménagement intérieur, entretien, et restauration d’édifices.</p>
+            <a href="/batiment" class="text-blue-800 font-bold mt-4 inline-block hover:underline">Voir plus</a>
+          </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="card bg-white shadow-lg rounded-lg overflow-hidden transform hover:scale-105 transition-transform">
+          <img src="./static/ser/genie.jpg" alt="Génie Civil" class="w-full h-40 object-cover">
+          <div class="p-4">
+            <h3 class="text-xl font-bold text-blue-800 mb-2">Génie Civil</h3>
+            <p class="text-gray-600">Développement des infrastructures d’une région ou d’un pays.</p>
+            <a href="/geniecivil" class="text-blue-800 font-bold mt-4 inline-block hover:underline">Voir plus</a>
+          </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="card bg-white shadow-lg rounded-lg overflow-hidden transform hover:scale-105 transition-transform">
+          <img src="./static/ser/electricite.jpg" alt="Électricité" class="w-full h-40 object-cover">
+          <div class="p-4">
+            <h3 class="text-xl font-bold text-blue-800 mb-2">Électricité</h3>
+            <p class="text-gray-600">Installation, dépannage, et maintenance des équipements électriques.</p>
+            <a href="/electricite" class="text-blue-800 font-bold mt-4 inline-block hover:underline">Voir plus</a>
+          </div>
+        </div>
+
+        <!-- Add more cards as needed -->
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-blue-800 text-white py-10">
+    <div class="container mx-auto px-6">
+      <div class="flex flex-col lg:flex-row justify-between">
+        <div class="mb-6 lg:mb-0">
+          <img src="./static/images/logo.png" alt="Logo SGCI" class="h-16">
+        </div>
+        <div class="flex flex-col lg:flex-row gap-10">
+          <!-- Liens rapides -->
+          <div>
+            <h4 class="font-bold mb-2">Liens rapides</h4>
+            <ul class="space-y-2">
+              <li><a href="/àpropos" class="hover:underline">À propos</a></li>
+              <li><a href="/projet" class="hover:underline">Projets</a></li>
+              <li><a href="/service" class="hover:underline">Services</a></li>
+              <li><a href="/partenaire" class="hover:underline">Partenaires</a></li>
+              <li><a href="/contact" class="hover:underline">Contact</a></li>
+            </ul>
+          </div>
+          <!-- Contact -->
+          <div>
+            <h4 class="font-bold mb-2">Contactez-nous</h4>
+            <p>Email : <a href="mailto:sgci.sarl@sg-ci.com" class="underline">sgci.sarl@sg-ci.com</a></p>
+            <p>Téléphone : <a href="tel:+2252721585960" class="underline">(+225) 27 21 58 59 60</a></p>
+          </div>
+          <!-- Adresse -->
+          <div>
+            <h4 class="font-bold mb-2">Adresse</h4>
+            <p>Port-Bouet, Abidjan, Côte d'Ivoire</p>
+          </div>
+        </div>
+      </div>
+      <div class="text-center mt-6 text-sm">&copy; 2024 SGCI. Tous droits réservés.</div>
+    </div>
+  </footer>
+</body>
+</html>

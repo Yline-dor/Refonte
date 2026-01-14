@@ -1,0 +1,519 @@
+
+
+/* Global Styles */ 
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background-color: #f8f9fa;
+}
+
+h1, h2, h3 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+/* Header */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+    background-color: #004080;
+    color: white;
+  }
+  
+  header .logo img {
+    max-height: 50px;
+  }
+  
+  header nav {
+    flex-grow: 1;
+    text-align: center;
+  }
+  
+  header nav ul {
+    list-style: none;
+    display: inline-flex; /* S'assure que les éléments restent en ligne */
+    gap: 20px; /* Espacement uniforme */
+  }
+  
+  header nav ul li {
+    display: inline-block;
+  }
+  
+  header nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+  }
+  
+  header nav ul li a:hover {
+    text-decoration: underline;
+  }
+  /* Style général pour le menu */
+nav ul {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    justify-content: space-around;
+  }
+  
+  /* Style pour chaque élément de liste */
+  nav ul li {
+    position: relative;
+  }
+  
+  /* Style du lien */
+  nav ul li a {
+    text-decoration: none;
+    color: #333; /* Couleur du texte */
+    padding: 10px 20px;
+    display: block;
+  }
+  
+  /* Style du bouton */
+  nav ul li button {
+    background-color: #007bff; /* Couleur de fond du bouton */
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px; /* Coins arrondis */
+    cursor: pointer;
+    display: inline-block;
+  }
+  
+  nav ul li button a {
+    color: white; /* Couleur du texte à l'intérieur du bouton */
+    text-decoration: none;
+    display: block;
+  }
+  
+  /* Effet au survol du bouton */
+  nav ul li button:hover {
+    background-color: #0056b3; /* Couleur de fond lorsque l'on survole */
+  }
+  
+  /* Style au survol du lien */
+  nav ul li a:hover {
+    color: #007bff;
+  }
+  
+
+/* Hero Section */
+.hero {
+    background: url("../static/propos/image1.png") no-repeat center center/cover;
+    height: 300px; /* Hauteur fixe */
+    min-height: 60vh; /* Hauteur minimale */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative; /* Nécessaire pour positionner .overlay */
+    color: white;
+}
+
+.hero .overlay {
+    background: rgba(0, 0, 0, 0.5); /* Superposition semi-transparente */
+    position: absolute; /* Se positionne par rapport à .hero */
+    top: 0;
+    left: 0;
+    width: 100%; /* Couvre toute la largeur de .hero */
+    height: 100%; /* Couvre toute la hauteur de .hero */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+.hero h1 {
+    font-size: 2.5em;
+    padding: 0 15px;
+}
+
+/* Notre Histoire */
+/* Conteneur principal */
+.container {
+    width: 85%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 30px 0;
+}
+
+/* Titre principal */
+.about h2 {
+    text-align: center;
+    font-size: 2.5em;
+    font-weight: bold;
+    margin-bottom: 40px;
+    color: #222;
+}
+
+/* Disposition des éléments */
+.history-row {
+    display: flex;
+    flex-direction: column;
+    gap: 50px; /* Espacement entre les blocs */
+}
+
+/* Élément individuel */
+.history-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.history-item:nth-child(even) {
+    flex-direction: row-reverse; /* Alterner la disposition */
+}
+
+/* Texte */
+.history-text {
+    flex: 1;
+    max-width: 50%;
+}
+
+.history-text h3 {
+    font-size: 1.8em;
+    font-weight: bold;
+    margin-bottom: 15px;
+    color: #333;
+}
+
+.history-text p {
+    font-size: 1em;
+    line-height: 1.8;
+    color: #666;
+}
+
+/* Image */
+.history-image {
+    flex: 1;
+    max-width: 40%; /* Limite la taille des images */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    background: #fff; /* Optionnel : couleur d'arrière-plan pour contraste */
+    clip-path: polygon(25% 0%, 75% 0%, 100% 50%, 75% 100%, 25% 100%, 0% 50%); /* Forme hexagonale */
+}
+
+.history-image img {
+    width: 100%; /* S’adapte à la largeur maximale */
+    height: auto; /* Conserve les proportions */
+    clip-path: inherit; /* Hérite de la forme hexagonale */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1); /* Ajout d’une ombre douce */
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .history-item {
+        flex-direction: column; /* Empile les éléments sur petits écrans */
+        text-align: center;
+    }
+
+    .history-image {
+        max-width: 100%; /* Images prennent toute la largeur */
+        clip-path: none; /* Supprime la forme hexagonale pour les petits écrans si nécessaire */
+        border-radius: 5px; /* Ajoute des coins arrondis en alternative */
+    }
+
+    .history-text {
+        max-width: 100%; /* Texte prend toute la largeur */
+    }
+}
+
+
+
+/* Équipe */
+/* Section Équipe */
+.team {
+    background: #f8f9fa; /* Fond gris clair */
+    padding: 50px 20px;
+    text-align: center;
+}
+
+.team h2 {
+    font-size: 2.5em;
+    font-weight: bold;
+    margin-bottom: 40px;
+    color: #333;
+}
+
+.team-grid {
+    display: flex;
+    justify-content: space-between; /* Espace entre les cartes */
+    align-items: stretch;
+    flex-wrap: nowrap; /* Empêche la grille de passer à plusieurs lignes */
+    gap: 20px; /* Espacement entre les cartes */
+    overflow-x: auto; /* Permet le défilement horizontal si nécessaire */
+}
+
+.team-member {
+    background: #fff; /* Fond blanc pour chaque carte */
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1); /* Ombre douce */
+    max-width: 250px;
+    flex: 0 0 22%; /* Chaque carte occupe 22% de la largeur totale */
+    text-align: center;
+    transition: transform 0.3s ease-in-out; /* Animation au survol */
+}
+
+.team-member:hover {
+    transform: scale(1.05); /* Légère mise en avant au survol */
+}
+
+.team-member img {
+    width: 100px; /* Taille fixe des photos */
+    height: 100px;
+    border-radius: 50%; /* Forme circulaire */
+    margin-bottom: 15px;
+    object-fit: cover; /* Ajuste l'image à l'intérieur du cercle */
+}
+
+.team-member h3 {
+    font-size: 1.5em;
+    font-weight: bold;
+    margin-bottom: 10px;
+    color: #333;
+}
+
+.team-member p {
+    font-size: 1em;
+    color: #666;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .team-grid {
+        overflow-x: scroll; /* Permet le défilement horizontal sur les petits écrans */
+    }
+
+    .team-member {
+        flex: 0 0 30%; /* Les cartes sont légèrement plus grandes pour améliorer la lisibilité */
+    }
+}
+
+@media (max-width: 480px) {
+    .team-member {
+        flex: 0 0 40%; /* Sur les très petits écrans, les cartes deviennent encore plus grandes */
+    }
+}
+
+
+/* Témoignages */
+/* Témoignages */
+.testimonials {
+    background: #f5f2f2; /* Fond bleu de la section */
+    padding: 50px 20px;
+    text-align: center;
+    color: rgb(14, 2, 2); /* Texte blanc */
+}
+
+.testimonials h2 {
+    font-size: 2.5em;
+    font-weight: bold;
+    margin-bottom: 40px;
+}
+
+.testimonials-grid {
+    display: flex;
+    justify-content: center; /* Aligne les témoignages au centre */
+    gap: 30px; /* Espacement entre les cartes */
+    flex-wrap: wrap; /* Permet l’adaptation pour petits écrans */
+}
+
+.testimonial {
+    background: #0048a0; /* Bleu plus foncé pour les cartes */
+    border: 2px solid #fff; /* Contour blanc des cartes */
+    padding: 20px;
+    border-radius: 10px; /* Coins arrondis */
+    color: white; /* Texte blanc */
+    max-width: 300px; /* Largeur maximale des cartes */
+    flex: 1; /* Les cartes occupent un espace équitable */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1); /* Ombre douce */
+    transition: transform 0.3s ease-in-out; /* Animation au survol */
+    text-align: left; /* Alignement du texte à gauche */
+}
+
+.testimonial:hover {
+    transform: scale(1.05); /* Zoom au survol */
+}
+
+.testimonial p {
+    font-size: 1.2em;
+    margin-bottom: 10px;
+    line-height: 1.6;
+}
+
+.client {
+    font-size: 1em;
+    font-weight: bold;
+    text-align: right; /* Alignement à droite du client */
+    color: #ddd; /* Couleur claire pour le nom */
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .testimonials-grid {
+        flex-direction: column; /* Empile les témoignages sur petits écrans */
+        align-items: center;
+    }
+
+    .testimonial {
+        max-width: 90%; /* Les cartes prennent presque toute la largeur */
+    }
+}
+
+/* Pourquoi Nous */
+.why-us {
+    background: #F3F25B; /* Couleur de fond jaune pâle */
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.why-us h2 {
+    font-size: 2.5em;
+    font-weight: bold;
+    margin-bottom: 30px;
+    color: #333;
+}
+
+.reasons-grid {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap; /* Pour bien s'adapter aux petits écrans */
+    gap: 20px;
+}
+
+.reason {
+    flex: 1;
+    max-width: 200px;
+    text-align: center;
+    background: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1); /* Ombre douce */
+    transition: transform 0.3s ease-in-out; /* Animation au survol */
+}
+
+.reason:hover {
+    transform: scale(1.1); /* Agrandissement au survol */
+}
+
+.reason img {
+    width: 60px; /* Taille des icônes */
+    height: 60px;
+    margin-bottom: 10px;
+}
+
+.reason p {
+    font-size: 1.2em;
+    font-weight: bold;
+    color: #444;
+}
+/* Footer */
+/* Conteneur général du footer */
+.footer {
+    background-color: white;
+    color: #003366;
+    padding: 40px 20px;
+    font-size: 0.9em;
+  }
+  
+  /* Conteneur pour les sections principales */
+  .footer-container {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr); /* 6 colonnes de largeur égale */
+    gap: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+  .footer-logo img {
+    height: 50px; /* Ajustez la hauteur selon vos besoins */
+    width: auto; /* Garde les proportions correctes */
+    max-width: 100%; /* Assure que le logo ne dépasse pas son conteneur */
+    display: block; /* Évite les espaces indésirables sous l'image */
+    margin: 0 auto; /* Centre le logo dans son conteneur */
+  }
+  .footer-logo {
+    text-align: center; /* Centre le logo et le texte */
+    padding: 10px 0; /* Réduit les espaces autour du logo */
+  }
+    
+  /* Sections individuelles */
+  .footer-section h4 {
+    font-size: 1em;
+    margin-bottom: 10px;
+  }
+  
+  .footer-section p,
+  .footer-section ul {
+    margin: 5px 0;
+    padding: 0;
+    list-style: none;
+  }
+  
+  .footer-section ul li {
+    margin-bottom: 5px;
+  }
+  
+  .footer-section ul li a {
+    color: #003366;
+    text-decoration: none;
+  }
+  
+  .footer-section ul li a:hover {
+    text-decoration: underline;
+  }
+  
+  /* Section "S'abonner" */
+  .footer-subscribe form {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 10px;
+  }
+  
+  .subscribe-input {
+    flex: 1;
+    padding: 8px;
+    border: none;
+    border-radius: 3px;
+  }
+  
+  .subscribe-btn {
+    background-color: #003366;
+    color: white;
+    border: none;
+    border-radius: 3px;
+    padding: 8px 12px;
+    cursor: pointer;
+  }
+  
+  /* Bas de page */
+  .footer-bottom {
+    text-align: center;
+    margin-top: 20px;
+    border-top: 1px solid #003366;
+    padding-top: 10px;
+  }
+  
+  .social-icons a {
+    color: #003366;
+    text-decoration: none;
+    margin-left: 10px;
+  }
+  
+  .social-icons a:hover {
+    color: #0078d4;
+  }
+  

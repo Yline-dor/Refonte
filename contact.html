@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - Logistica</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./static/contact.css">
+</head>
+<body>
+
+  <header>
+    <div class="logo">
+      <img src="./static/contact/logo.png" alt="Logo">
+    </div>
+    <nav>
+      <ul>
+        <li><a href="/accueil">Accueil</a></li>
+        <li><a href="/àpropos">À propos</a></li>
+        <li><a href="/projet">Projets</a></li>
+        <li><a href="/service">Services</a></li>
+        <li><a href="/partenaire">Partenaires</a></li>
+        <li><button><a href="/contact">Contact</a></button></li>
+      </ul>
+    </nav>
+  </header>
+    <!-- Section Héros -->
+    <section class="hero-section">
+        <div class="hero-container">
+            <div class="hero-text">
+                <h1>Discutons de<br>Votre Beau Projet</h1>
+                <div class="hero-details">
+                    <div class="detail-item">
+                        <strong>Adresse :</strong>
+                        <p>Côte d’Ivoire, Abidjan, Port Bouet</p>
+                    </div>
+                    <div class="detail-item">
+                        <strong>Email :</strong>
+                        <p><a href="mailto:sgci.societe@gmail.com">sgci.societe@gmail.com</a></p>
+                    </div>
+                    <div class="detail-item">
+                        <strong>Téléphone :</strong>
+                        <p>+225 51 54 45 55</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Formulaire de contact -->
+    <div class="contact-map-wrapper">
+        <!-- Section "Nous rejoindre" -->
+        <div class="contact-container">
+            <div class="contact-text">
+                <h2>Nous rejoindre</h2>
+                <p>Bienvenue dans notre espace de relation client. Remplissez le formulaire ci-dessous pour nous contacter.</p>
+            </div>
+            <form class="contact-form">
+                <div class="form-group">
+                    <label for="name">Nom *</label>
+                    <input type="text" id="name" name="name" placeholder="Votre nom" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email *</label>
+                    <input type="email" id="email" name="email" placeholder="Votre email" required>
+                </div>
+                <div class="form-group">
+                    <label for="phone">Téléphone *</label>
+                    <input type="tel" id="phone" name="phone" placeholder="Votre numéro de téléphone" required>
+                </div>
+                <div class="form-group">
+                    <label for="message">Message *</label>
+                    <textarea id="message" name="message" placeholder="Votre message" required></textarea>
+                </div>
+                <button type="submit" class="form-button">Envoyer</button>
+            </form>
+        </div>
+    
+        <!-- Section "Nous localiser" -->
+        <div class="map-container">
+            <div class="map-text">
+                <h2>Nous localiser</h2>
+                <p>Carte de localisation</p>
+            </div>
+            <div class="map">
+                <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3153.835434509487!2d-122.42196178468112!3d37.77492927975966!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x80858064d8f8a32d%3A0x5a47303ccaf6343!2sC%C3%B4te%20d%E2%80%99Ivoire%2C%20Abidjan%2C%20Port%20Bouet!5e0!3m2!1sen!2sus!4v1695073134567!5m2!1sen!2sus"
+                    allowfullscreen=""
+                    loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade"
+                ></iframe>
+            </div>
+        </div>
+    </div>
+    
+    
+    <!-- Pied de page -->
+   <!-- Footer -->
+   <footer class="footer">
+    <div class="footer-container">
+      <!-- Colonne 1: Logo -->
+      <div class="footer-section footer-logo">
+        <img src="./static/contact/logo.png" alt="SGCI Logo">
+        <p>LE SERVICE PLUS 24/24</p>
+      </div>
+  
+      <!-- Colonne 2: S'abonner -->
+      <div class="footer-section footer-subscribe">
+        <h4>S'abonner</h4>
+        <form>
+          <input type="email" placeholder="Ton email" class="subscribe-input">
+          <button type="submit" class="subscribe-btn">Envoyez →</button>
+        </form>
+        <p>Abonnez-vous à notre newsletter pour recevoir notre flux hebdomadaire.</p>
+      </div>
+  
+      <!-- Colonne 3: Projets -->
+      <div class="footer-section footer-projects">
+        <h4>Projets</h4>
+        <ul>
+          <li><a href="/residence">Résidence</a></li>
+          <li><a href="/echangeur">Échangeur d'Abidjan</a></li>
+          <li><a href="/projet">Pont ADO</a></li>
+          <li><a href="/projet"></a>Basilique</li>
+          <li><a href="/projet">Stade d'Ébimpé</a></li>
+          <li><a href="/projet">Autoroute du Nord</a></li>
+        </ul>
+      </div>
+  
+      <!-- Colonne 4: Liens rapides -->
+      <div class="footer-section footer-links">
+        <h4>Liens Rapides</h4>
+        <ul>
+          <li><a href="/àpropos">À propos</a></li>
+          <li><a href="/projet">Projets</a></li>
+          <li><a href="/service">Services</a></li>
+          <li><a href="/partenaire">Partenaires</a></li>
+          <li><a href="/contact">Contact</a></li>
+        </ul>
+      </div>
+  
+      <!-- Colonne 5: Contact -->
+      <div class="footer-section footer-contact">
+        <h4>Contactez-nous</h4>
+        <p>hi@justhome.com</p>
+        <p>(123) 456-7890</p>
+      </div>
+  
+      <!-- Colonne 6: Adresse -->
+      <div class="footer-section footer-address">
+        <h4>Notre adresse</h4>
+        <p>99 Fifth Avenue, 3rd Floor</p>
+        <p>San Francisco, CA 1980</p>
+      </div>
+    </div>
+  
+    <!-- Bas de page -->
+    <div class="footer-bottom">
+      <p>Copyright © 2024. SGCI</p>
+      <div class="social-icons">
+        <a href="#"></a>
+        <a href="#"></a>
+        <a href="#"></a>
+        <a href="#"></a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

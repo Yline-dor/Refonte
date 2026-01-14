@@ -1,0 +1,364 @@
+/* General styles */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    color: #333;
+    
+  }
+  
+  .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto; /* Centrer le contenu */
+    padding: 0 20px; 
+  }
+  
+/* Header */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+    background-color: #29377A;
+    color: white;
+    
+  }
+  
+  header .logo img {
+    max-height: 50px;
+  }
+  
+  header nav {
+    flex-grow: 1;
+    text-align: center;
+  }
+  
+  header nav ul {
+    list-style: none;
+    display: inline-flex; /* S'assure que les éléments restent en ligne */
+    gap: 20px; /* Espacement uniforme */
+  }
+  
+  header nav ul li {
+    display: inline-block;
+  }
+  
+  header nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+  }
+  
+  header nav ul li a:hover {
+    text-decoration: underline;
+  }
+  /* Style général pour le menu */
+nav ul {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    justify-content: space-around;
+  }
+  
+  /* Style pour chaque élément de liste */
+  nav ul li {
+    position: relative;
+  }
+  
+  /* Style du lien */
+  nav ul li a {
+    text-decoration: none;
+    color: #333; /* Couleur du texte */
+    padding: 10px 20px;
+    display: block;
+  }
+  
+  /* Style du bouton */
+  nav ul li button {
+    background-color: #007bff; /* Couleur de fond du bouton */
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px; /* Coins arrondis */
+    cursor: pointer;
+    display: inline-block;
+  }
+  
+  nav ul li button a {
+    color: white; /* Couleur du texte à l'intérieur du bouton */
+    text-decoration: none;
+    display: block;
+  }
+  
+  /* Effet au survol du bouton */
+  nav ul li button:hover {
+    background-color: #29377A; /* Couleur de fond lorsque l'on survole */
+  }
+  
+  /* Style au survol du lien */
+  nav ul li a:hover {
+    color: #007bff;
+  }
+
+
+/* Intro Section */
+.intro {
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.intro h1 {
+    font-size: 2.5em;
+    margin-bottom: 10px;
+    color: #29377A; /* Une couleur pour plus de contraste */
+}
+
+.intro p {
+    font-size: 1.2em;
+    text-align: justify; /* Justifie le texte */
+    max-width: 800px; /* Limite la largeur du texte */
+    margin: 0 auto; /* Centre le paragraphe dans la section */
+    line-height: 1.8; /* Améliore la lisibilité */
+    color: #333; /* Couleur douce pour le texte */
+}
+
+  
+  /* Services Section */
+/* Section Services */
+.services {
+    padding: 50px 20px;
+  }
+  
+  .services h2 {
+    text-align: center;
+    font-size: 2em;
+    margin-bottom: 20px;
+  }
+  
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); /* 3 colonnes */
+    gap: 20px; /* Espacement entre les cartes */
+    max-width: 1200px;
+    margin: 0 auto; /* Centrer la grille */
+  }
+  
+  .card {
+    background-color: #f9f9f9;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    overflow: hidden;
+    text-align: center;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    position: relative;
+    overflow: hidden;  /* Cache tout ce qui dépasse du bord de la carte */
+    transition: transform 0.3s ease-in-out; 
+  }
+  
+  .card img {
+    width: 100%;
+    height: auto;
+  }
+  
+  .card h3 {
+    font-size: 1.5em;
+    margin: 15px 0;
+  }
+  
+  .card p {
+    padding: 0 15px;
+  }
+  
+  .card-link {
+    display: inline-block;
+    margin: 15px 0;
+    color: #29377A;
+    text-decoration: none;
+    font-weight: bold;
+  }
+  
+  .card-link:hover {
+    text-decoration: underline;
+  }
+
+  .card:hover {
+    transform: scale(1.05); /* L'effet de zoom s'applique uniquement à la carte */
+}
+  
+  /* Adaptabilité pour les petits écrans */
+  @media (max-width: 768px) {
+    .grid {
+      grid-template-columns: repeat(2, 1fr); /* 2 colonnes sur des écrans plus petits */
+    }
+  }
+  
+  @media (max-width: 480px) {
+    .grid {
+      grid-template-columns: 1fr; /* 1 colonne sur les très petits écrans */
+    }
+  }
+  
+  
+ /* Footer */
+
+ .footer-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 40px 20px;
+}
+
+.footer-container .footer-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.footer-container .footer-main {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 20px;
+}
+
+.footer-container .footer-bottom {
+    text-align: center;
+    margin-top: 40px;
+    font-size: 0.9rem;
+    color: #666;
+}
+
+.footer {
+    background-color: #f9f9f9;
+    padding: 40px 20px;
+    font-family: Arial, sans-serif;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Ligne supérieure */
+.footer-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.logo img {
+    width: 80px;
+}
+
+.social-links {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.social-links span {
+    font-weight: bold;
+    margin-right: 10px;
+}
+
+.social-links a {
+    text-decoration: none;
+    color: #29377A;
+    font-size: 1.2rem;
+}
+
+.social-links a:hover {
+    color: #FFD700;
+}
+
+/* Contenu principal */
+.footer-main {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 20px;
+}
+
+.footer-column h4 {
+    font-size: 1.2rem;
+    margin-bottom: 10px;
+    color: #29377A;
+}
+
+.footer-column ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-column ul li {
+    margin-bottom: 5px;
+}
+
+.footer-column ul li a {
+    text-decoration: none;
+    color: #333;
+}
+
+.footer-column ul li a:hover {
+    text-decoration: underline;
+}
+
+.footer-column form {
+    display: flex;
+    gap: 10px;
+}
+
+.footer-column input[type="email"] {
+    flex: 1;
+    padding: 8px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+
+.footer-column button {
+    background-color: #29377A;
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.footer-column button:hover {
+    background-color: #FFD700;
+    color: #29377A;
+}
+
+/* Ligne inférieure */
+.footer-bottom {
+    text-align: center;
+    margin-top: 40px;
+    font-size: 0.9rem;
+    color: #666;
+}
+
+.footer-bottom p {
+    margin: 0;
+}
+
+/* Mobile Responsiveness */
+@media (max-width: 768px) {
+    .footer-top {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .social-links {
+        margin-top: 10px;
+    }
+
+    .footer-main {
+        grid-template-columns: 1fr;
+    }
+
+    .footer-column form {
+        flex-direction: column;
+    }
+}

@@ -1,0 +1,366 @@
+/* Général */
+body {
+  font-family: 'Roboto', sans-serif;
+  margin: 0;
+  padding: 0;
+  line-height: 1.6;
+}
+
+/* Header */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 50px;
+  background-color: #004080;
+  color: white;
+}
+
+header .logo img {
+  max-height: 50px;
+}
+
+header nav {
+  flex-grow: 1;
+  text-align: center;
+}
+
+header nav ul {
+  list-style: none;
+  display: inline-flex; /* S'assure que les éléments restent en ligne */
+  gap: 20px; /* Espacement uniforme */
+}
+
+header nav ul li {
+  display: inline-block;
+}
+
+header nav ul li a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+header nav ul li a:hover {
+  text-decoration: underline;
+}
+/* Style général pour le menu */
+nav ul {
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  justify-content: space-around;
+}
+
+/* Style pour chaque élément de liste */
+nav ul li {
+  position: relative;
+}
+
+/* Style du lien */
+nav ul li a {
+  text-decoration: none;
+  color: #333; /* Couleur du texte */
+  padding: 10px 20px;
+  display: block;
+}
+
+/* Style du bouton */
+nav ul li button {
+  background-color: #007bff; /* Couleur de fond du bouton */
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px; /* Coins arrondis */
+  cursor: pointer;
+  display: inline-block;
+}
+
+nav ul li button a {
+  color: white; /* Couleur du texte à l'intérieur du bouton */
+  text-decoration: none;
+  display: block;
+}
+
+/* Effet au survol du bouton */
+nav ul li button:hover {
+  background-color: #0056b3; /* Couleur de fond lorsque l'on survole */
+}
+
+/* Style au survol du lien */
+nav ul li a:hover {
+  color: #007bff;
+
+}
+
+/* Section Hero */
+.hero {
+  background-image: url("../static/elec/v2322_299.png"); /* Remplacez avec le chemin de votre image */
+  background-size: cover;
+  background-position: center;
+  height: 50vh; /* Ajustez selon la hauteur désirée */
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.hero::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.3); /* Overlay légèrement transparent */
+  z-index: 1;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  color: white;
+  max-width: 700px;
+  padding: 0 1rem;
+}
+
+.hero-content h1 {
+  font-size: 3rem;
+  font-weight: bold;
+  margin-bottom: 1rem;
+  text-transform: uppercase;
+}
+
+.hero-content p {
+  font-size: 1.2rem;
+  line-height: 1.8;
+}
+
+/* Info Section */
+.info-section {
+  padding: 2rem;
+  background-color: #f9f9f9; /* Couleur d'arrière-plan douce */
+}
+
+.info-container {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.info-text {
+  flex: 1;
+  font-size: 1.2rem;
+  line-height: 1.8;
+}
+
+.info-text h2 {
+  color: #29377A;
+  margin-bottom: 1rem;
+}
+
+.info-image {
+  flex: 1;
+  text-align: center;
+}
+
+.info-image img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px; /* Optionnel : coins arrondis */
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* Optionnel : ombre douce */
+}
+
+/* Services Section */
+.services {
+  padding: 4rem 2rem;
+  background-color: #f0ebeb;
+  text-align: center;
+}
+
+.services-title {
+  font-size: 1.5rem;
+  color: #060607;
+  margin-bottom: 2rem;
+}
+
+.service-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr); /* 4 colonnes de largeur égale */
+  gap: 0; /* Supprime l'espace entre les cases */
+  justify-content: center; /* Centre la grille horizontalement */
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+.service-item {
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  padding: 1.5rem;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.service-item:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+
+.service-content h3 {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: #080808;
+  margin-bottom: 0.5rem;
+}
+
+.service-content p {
+  font-size: 1rem;
+  color: #666;
+  margin-top: 0.5rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+/* Section Galerie d'images */
+.image-gallery {
+  padding: 2rem 0; /* Espacement autour de la section */
+  background-color: #f9f9f9; /* Couleur de fond douce */
+  text-align: center; /* Centrage du texte */
+}
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr); /* 4 colonnes */
+  gap: 20px; /* Espacement entre les images */
+  max-width: 1200px; /* Limite la largeur */
+  margin: 0 auto; /* Centrer la grille */
+}
+.gallery-item p {
+  font-size: 0.475rem; /* Taille réduite des descriptions */
+  color: #666; /* Couleur douce */
+  line-height: 1.4; /* Espacement entre les lignes */
+  margin-top: 0.3rem; /* Espacement avec le titre */
+  text-align: center; /* Justifie le texte */
+}
+.gallery-item {
+  background: white;
+  border-radius: 8px; /* Coins arrondis */
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* Ombre douce */
+  overflow: hidden; /* Assure que les images restent dans le conteneur */
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.gallery-item:hover {
+  transform: translateY(-5px); /* Effet de flottement au survol */
+  box-shadow: 0 8px 12px rgba(0, 0, 0, 0.2);
+}
+
+.gallery-item img {
+  width: 100%;
+  height: 200px; /* Taille fixe pour les images */
+  object-fit: cover; /* Assure un cadrage optimal des images */
+}
+
+.gallery-item h3 {
+  font-size: 1.2rem;
+  color: #29377A; /* Couleur principale */
+  margin: 10px 0 5px;
+}
+
+.gallery-item p {
+  font-size: 1rem;
+  color: #666;
+  margin-bottom: 1rem;
+}
+
+/* Footer */
+/* Footer */
+/* Conteneur général du footer */
+.footer {
+  background-color: white;
+  color: #003366;
+  padding: 40px 20px;
+  font-size: 0.9em;
+  }
+  /* Conteneur pour les sections principales */
+  .footer-container {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr); /* 6 colonnes de largeur égale */
+  gap: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+  }
+  .footer-logo img {
+  height: 50px; /* Ajustez la hauteur selon vos besoins */
+  width: auto; /* Garde les proportions correctes */
+  max-width: 100%; /* Assure que le logo ne dépasse pas son conteneur */
+  display: block; /* Évite les espaces indésirables sous l'image */
+  margin: 0 auto; /* Centre le logo dans son conteneur */
+  }
+  .footer-logo {
+  text-align: center; /* Centre le logo et le texte */
+  padding: 10px 0; /* Réduit les espaces autour du logo */
+  }
+  /* Sections individuelles */
+  .footer-section h4 {
+  font-size: 1em;
+  margin-bottom: 10px;
+  }
+  .footer-section p,
+  .footer-section ul {
+  margin: 5px 0;
+  padding: 0;
+  list-style: none;
+  }
+  .footer-section ul li {
+  margin-bottom: 5px;
+  }
+  .footer-section ul li a {
+  color: #003366;
+  text-decoration: none;
+  }
+  .footer-section ul li a:hover {
+  text-decoration: underline;
+  }
+  /* Section "S'abonner" */
+  .footer-subscribe form {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 10px;
+  }
+  .subscribe-input {
+  flex: 1;
+  padding: 8px;
+  border: none;
+  border-radius: 3px;
+  }
+  .subscribe-btn {
+  background-color: #003366;
+  color: white;
+  border: none;
+  border-radius: 3px;
+  padding: 8px 12px;
+  cursor: pointer;
+  }
+  /* Bas de page */
+  .footer-bottom {
+  text-align: center;
+  margin-top: 20px;
+  border-top: 1px solid #003366;
+  padding-top: 10px;
+  }
+  .social-icons a {
+  color: #003366;
+  text-decoration: none;
+  margin-left: 10px;
+  }
+  .social-icons a:hover {
+  color: #0078d4;
+  }
